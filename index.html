@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Моллюски и Членистоногие — тренажёр, 7 класс</title>
+<meta name="theme-color" content="#1f5f45">
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="top">
+  <h1>Моллюски и Членистоногие</h1>
+  <p class="sub">Биология 7 · Суматохин, Трайтак · §§ 9–11</p>
+  <p id="net" class="net" aria-live="polite"></p>
+</header>
+<nav class="tabs" role="tablist">
+  <button role="tab" data-tab="plan" aria-selected="true">План 30 мин</button>
+  <button role="tab" data-tab="notes">Шпаргалка</button>
+  <button role="tab" data-tab="cards">Карточки</button>
+  <button role="tab" data-tab="sort">Рак или паук?</button>
+  <button role="tab" data-tab="quiz">Тест</button>
+</nav>
+<main>
+  <section id="plan" class="panel">
+    <div class="timer card">
+      <div id="tStage" class="stage">Нажми «Старт», и таймер поведёт тебя по плану</div>
+      <div id="tClock" class="clock">30:00</div>
+      <div class="bar"><div id="tBar"></div></div>
+      <div class="row">
+        <button id="tStart" class="btn primary">Старт</button>
+        <button id="tNext" class="btn">Следующий этап</button>
+        <button id="tReset" class="btn ghost">Сбросить</button>
+      </div>
+    </div>
+    <ol id="planList" class="plan"></ol>
+  </section>
+
+  <section id="notes" class="panel" hidden></section>
+
+  <section id="cards" class="panel" hidden>
+    <div class="row filter" id="cardFilter"></div>
+    <div class="flip" id="flip" tabindex="0" role="button" aria-label="Перевернуть карточку">
+      <div class="face front" id="cFront"></div>
+      <div class="face back" id="cBack"></div>
+    </div>
+    <p class="muted center" id="cCount"></p>
+    <div class="row center">
+      <button class="btn" id="cPrev">← Назад</button>
+      <button class="btn primary" id="cTurn">Перевернуть</button>
+      <button class="btn" id="cNext">Дальше →</button>
+    </div>
+    <div class="row center">
+      <button class="btn ok" id="cKnow">Знаю</button>
+      <button class="btn bad" id="cRepeat">Повторить</button>
+    </div>
+    <p class="muted center" id="cStat"></p>
+  </section>
+
+  <section id="sort" class="panel" hidden>
+    <p class="muted">Куда отнести животное или признак? Нажми на нужную кнопку.</p>
+    <div class="card big" id="sItem"></div>
+    <div class="row center sortbtns" id="sBtns"></div>
+    <div id="sFeedback" class="feedback" tabindex="-1" aria-live="polite"></div>
+    <p class="center"><b id="sScore"></b></p>
+    <div class="row center"><button class="btn ghost" id="sRestart">Начать заново</button></div>
+  </section>
+
+  <section id="quiz" class="panel" hidden>
+    <div class="row filter" id="quizFilter"></div>
+    <div id="qBox"></div>
+    <div id="qResult" class="feedback" tabindex="-1" aria-live="polite"></div>
+  </section>
+</main>
+<script src="./app.js"></script>
+<!-- ПАНЕЛЬ АВТОРА -->
+<style>
+.author-bar{position:fixed;left:0;right:0;bottom:0;z-index:2147483000;display:flex;justify-content:center;align-items:center;gap:.5rem;flex-wrap:wrap;padding:.5rem 1rem;background:#0f2d22;color:#fff;font:600 14px/1.3 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;text-align:center;box-shadow:0 -2px 10px rgba(0,0,0,.15)}
+.author-bar a{color:#9ff0d2;text-decoration:none}
+.author-bar a:hover,.author-bar a:focus{text-decoration:underline}
+body{padding-bottom:3.25rem}
+</style>
+<div class="author-bar" role="contentinfo"><span>Ксения Каширина,</span> <a href="mailto:kashka2807@mail.ru">kashka2807@mail.ru</a></div>
+</body>
+</html>
